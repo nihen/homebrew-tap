@@ -1,28 +1,28 @@
 class Zsass < Formula
   desc "Sass compiler implemented in Zig"
   homepage "https://github.com/nihen/zsass"
-  version "0.4.0"
+  version "0.4.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nihen/zsass/releases/download/v0.4.0/zsass-v0.4.0-macos-aarch64.tar.gz"
-      sha256 "df00236643272355a2b1aaec155efe21877e102d7175f5ca6182b4459ef7913b"
+      url "https://github.com/nihen/zsass/releases/download/v0.4.1/zsass-v0.4.1-macos-aarch64.tar.gz"
+      sha256 "3bf66483ec67bd782729709957ebba0f71c598580497b18dd0207e016567a697"
     end
     on_intel do
-      url "https://github.com/nihen/zsass/releases/download/v0.4.0/zsass-v0.4.0-macos-x86_64.tar.gz"
-      sha256 "49d50b2805d38cb05f8a27338248b0f72b7821d52820091428b81e4219175b90"
+      url "https://github.com/nihen/zsass/releases/download/v0.4.1/zsass-v0.4.1-macos-x86_64.tar.gz"
+      sha256 "f92ec9b23081c1f567989dbe446759ead974b7238731af261060773d04a091cd"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nihen/zsass/releases/download/v0.4.0/zsass-v0.4.0-linux-aarch64.tar.gz"
-      sha256 "a860a28048f652c8828904ebba54f39c8e2fadd8e237fbfa5ed1adec8e0f2b50"
+      url "https://github.com/nihen/zsass/releases/download/v0.4.1/zsass-v0.4.1-linux-aarch64.tar.gz"
+      sha256 "1eff4f700d5ed50959eca42afc05a02104ce1f621013ccb0328b77178611a94d"
     end
     on_intel do
-      url "https://github.com/nihen/zsass/releases/download/v0.4.0/zsass-v0.4.0-linux-x86_64.tar.gz"
-      sha256 "f903a8d7fe4c4b96966901e0452062ee0c6e5be1f3ffc9a96778a99a5a119701"
+      url "https://github.com/nihen/zsass/releases/download/v0.4.1/zsass-v0.4.1-linux-x86_64.tar.gz"
+      sha256 "6de984100091588837f1201b7d19eb24316428aa30f95950320014fc354745f0"
     end
   end
 
