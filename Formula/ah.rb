@@ -1,28 +1,28 @@
 class Ah < Formula
   desc "Agent History - cross-agent session search CLI"
   homepage "https://github.com/nihen/ah"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/nihen/ah/releases/download/v0.10.0/ah-darwin-arm64"
-      sha256 "eabefab8be7d84da5b74d3e2e7df550f347c2b4adf4c9d78f26fd64dd4f59ba8"
+      url "https://github.com/nihen/ah/releases/download/v0.10.1/ah-darwin-arm64"
+      sha256 "71a305000fb735dd5135c914ad6743342b56ff3c81ef9f560eed092205c905c8"
     end
     on_intel do
-      url "https://github.com/nihen/ah/releases/download/v0.10.0/ah-darwin-x86_64"
-      sha256 "c93781a8640b985edbe396ef3198ea05517ba68d83354fdaa8a1b52b89f91982"
+      url "https://github.com/nihen/ah/releases/download/v0.10.1/ah-darwin-x86_64"
+      sha256 "7cc1d8b7e5d1f9c74a28c5b2f6f5a64dfd55a5763e0125162854547327266727"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/nihen/ah/releases/download/v0.10.0/ah-linux-arm64"
-      sha256 "de015d9eca03c7d746cffad3dee3e59796783818b3353a1fede5ba36a9dc0a18"
+      url "https://github.com/nihen/ah/releases/download/v0.10.1/ah-linux-arm64"
+      sha256 "7471ece2f4e927e23b778de929687f970ad9b2454aa3afbf7417693cc029115f"
     end
     on_intel do
-      url "https://github.com/nihen/ah/releases/download/v0.10.0/ah-linux-x86_64"
-      sha256 "24f99643b9088c36ee8230d0eff70e7f99cc228f08475cef30fa41a6d99e5ab4"
+      url "https://github.com/nihen/ah/releases/download/v0.10.1/ah-linux-x86_64"
+      sha256 "cad22e879227431603e652d61d96acf8f98b4f9e8ba2cd47a922dfa8b37c12e2"
     end
   end
 
